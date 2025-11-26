@@ -1,5 +1,54 @@
-commit 16c00c31f10b85b6a2f09c4484739d5d99a908f5
-Author: Ruslan Chyhryn <rusrus.0110@gmail.com>
-Date:   Wed Nov 26 12:03:48 2025 +0100
-
-    Add README.md and .gitignor(amend)
+    1  touch file.txt file2.txt
+    2  ls -l
+    3  git checkout -b nerFiles
+    4  ls -l
+    5  mkdir git-branch
+    6  cd git-branch
+    7  git init
+    8  touch file.txt file2.txt
+    9  git checkout -b newFiles
+   10  git add file.txt file2.txt
+   11  git commit -m "добавлены два файла"
+   12  git remote add origin https://github.com/rusrus0110-star/git-branch.git
+   13  git push -u origin newFiles
+   14  git remote remove origin
+   15  git remote add origin https://github.com/rusrus0110-star/git-branch.git
+   16  git push -u origin newFiles
+   17  mkdir git-branch
+   18  cd git-branch
+   19  git init
+   20  git remote add origin https://github.com/rusrus0110-star/git-branch.git
+   21  git checkout -b gitignore
+   22  nano .gitignore
+   23  git add .gitignore
+   24  git commit -m "add .gitignore file"
+   25  git push origin gitignore
+   26  git clone https://github.com/rusrus0110-star/Ruslan
+   27  cd Ruslan/
+   28  git chechout -b feature 
+   29  git checkout -b feature 
+   30  echo >README.md
+   31  echo >.gitignore
+   32  ls
+   33  ls -a
+   34  git add README.md .gitignore 
+   35  git commit -m "Add README.md and .gitignor"
+   36  git push origin feature 
+   37  git commit --amend -m "Add README.md and .gitignor(amend)"
+   38  git push origin feature --force
+   39  git checkout main
+   40  git merge feature
+   41  history > history.txt
+   42  git log > history.txt
+   43  git add history.txt 
+   44  git commit -m "Add history.txt"
+   45  git push origin main 
+   46  git branch
+   47  git checkout -b main
+   48  git merge feature
+   49  git push -u origin main 
+   50  git add history.txt 
+   51  git commit -m "Add history.txt"
+   52  ls
+   53  history
+   54  history > history.txt
