@@ -1,0 +1,5 @@
+commit 16c00c31f10b85b6a2f09c4484739d5d99a908f5
+Author: Ruslan Chyhryn <rusrus.0110@gmail.com>
+Date:   Wed Nov 26 12:03:48 2025 +0100
+
+    Add README.md and .gitignor(amend)
